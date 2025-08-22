@@ -35,10 +35,10 @@ sri.hash_html('/', '<script src="/static/main.js" integrity></script>')
 
 ## Usage
 
-- Using Flask? Flask specific documentation is [here](url)
-- Using Django? Django specific documentation is [here](url)
-- Using FastAPI? FastAPI specific documentation is [here](url)
-- Not using any of the above frameworks? Generic documentation is [here](url)
+- Using Flask? Flask specific documentation is [here](https://github.com/lvoz2/python_sri/wiki/Flask)
+- Using Django? Django specific documentation is [here](https://github.com/lvoz2/python_sri/wiki/Django)
+- Using FastAPI? FastAPI specific documentation is [here](https://github.com/lvoz2/python_sri/wiki/FastAPI)
+- Not using any of the above frameworks? Generic documentation is [here](https://github.com/lvoz2/python_sri/wiki/Generic)
 
 ## License
 
